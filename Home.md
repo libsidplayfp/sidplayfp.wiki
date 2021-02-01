@@ -4,11 +4,11 @@ to provide the best SID listening experience.
 ***
 
 [[images/sidplayfp_ANSI_stereo.jpeg]]  
-Sidplayfp 1.0 on ANSI console playing a stereo tune
+Sidplayfp 2.0 on ANSI console playing a stereo tune
 
 
 [[images/sidplayfp_ANSI.jpeg]]  
-Sidplayfp 1.0 on ANSI console
+Sidplayfp 2.0 on ANSI console
 
 [[images/sidplayfp.jpeg]]  
-Sidplayfp 1.0
+Sidplayfp 2.0
