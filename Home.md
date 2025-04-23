@@ -3,7 +3,7 @@ to provide the best SID listening experience.
 
 Copyright (c) 2000 Simon White  
 Copyright (c) 2007-2010 Antti Lankila  
-Copyright (c) 2010-2021 Leandro Nini <drfiemost@users.sourceforge.net>  
+Copyright (c) 2010-2025 Leandro Nini <drfiemost@users.sourceforge.net>  
 
 
 **STILView** is a command-line driven program to help you retrieve
